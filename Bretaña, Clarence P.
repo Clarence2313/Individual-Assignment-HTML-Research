@@ -1,0 +1,210 @@
+Example 1:
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Grouping Form Data with Fieldset</h2>
+<p>The fieldset element is used to group related data in a form, and the legend element defines
+a caption for the fieldset element.</p>
+<form action="/action_page.php">
+  <fieldset>
+    <legend>Personalia:</legend>
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname" value="John"><br>
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname" value="Doe"><br><br>
+    <input type="submit" value="Submit">
+  </fieldset>
+</form>
+</body>
+</html>
+
+Document Structure: The code follows a standard HTML5 skeleton, including the <!DOCTYPE
+html> declaration, the root <html> element, and the <body> containing the visible content.
+Semantic Elements:
+<fieldset>: Groups related elements within a form.
+<legend>: Provides a caption or title for the <fieldset> content.
+Form Elements:
+<form>: The container for the interactive controls.
+<label>: Defines labels for the input fields.
+<input type="text">: Text entry fields for "First name" and "Last name".
+<input type="submit">: A button to send the form data.
+Accessibility Features:
+The for attribute in the <label> tags matches the id of the <input> tags. This ensures screen
+readers announce the correct label and allows users to click the text to focus the input.
+The <fieldset> and <legend> provide a clear context for assistive technologies, informing the
+user that the two name fields belong to the "Personalia" category.
+
+Code Analysis
+
+A. Structure Analysis
+
+Does it use <!DOCTYPE html>?: Yes, the document begins with the correct HTML5 declaration
+ensuring the browser renders the page in standards mode.
+Are <html>, <head>, and <body> properly structured?: The <html> and <body> tags are present
+and properly nested. However, the document lacks a <head> section. While browsers will still
+render the form.
+Is indentation clear and readable?: The indentation is generally clear, The hierarchy correctly
+shows that the inputs are children of the fieldset.
+
+B. Elements and Tags
+
+What heading tags are used?: A single <h2> tag is used to describe the purpose of the page.
+Are list included?: No lists (<ul>, <ol>, or <li>) are included in this sample.
+Are images properly inserted?: No images are present.
+Are links correctly formatted?: There are no links present.
+
+C. Semantic HTML5 Usage
+Does it use:
+<header>: Not used.
+<nav>: Not used.
+<section>: Not used.
+<article>: Not used.
+While it misses the layout semantics, it excels in Form Semantics. By using <fieldset>
+instead of a generic <div>, the developer provides structural meaning to the group of inputs,
+which is the primary goal of Semantic HTML.
+
+Example 2:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nature Blog</title>
+</head>
+<body>
+  <header>
+    <h1>The Great Outdoors</h1>
+    <nav>
+      <a href="#home">Home</a> | <a href="#about">About</a>
+    </nav>
+</header>
+<main>
+  <article>
+    <h2>Understanding Ecosystems</h2>
+    <p>Ecosystems are complex networks of living organisms.</p>
+    <img src="forest.jpg" alt="A lush green forest with sunlight filtering through trees">
+    <section>
+      <h3>Key Components</h3>
+      <ul>
+        <li>Producers (Plants)</li>
+        <li>Consumers (Animals)</li>
+        <li>Decomposers (Fungi)</li>
+      </ul>
+    </section>
+  </article>
+  </main>
+</body>
+</html>
+
+Document structure: The document structure of the second example follows a standard HTML5
+skeleton, beginning with the <!DOCTYPE html> declaration and containing the necessary
+<html>, <head>, and <body> tags.
+Semantic elements used : the page uses <header> and <nav> to define the navigation, while
+the <article> and <section> tags provide a container for the blog post and its sub-topics.
+Form elements (if any): No forms
+Accessibility features: None
+
+Code Analysis
+
+A. Structure Analysis
+Does it use <!DOCTYPE html>?: yes the document uses the correct HTML5 declaration.
+Are <html>, <head>, and <body> properly structured?: The <html>, <head>, and <body> are all
+present and correctly nested.
+Is indentation clear and readable?: Uses clear, four-space indentation or tab key
+
+B. Elements and Tags
+What heading tags are used?: Uses <h1> for the site title, <h2> for the article title, and <h3> for
+the subsection.
+
+Are lists included?: Includes an unordered list (<ul>) to categorize ecosystem components.
+Are images properly inserted?: An <img> tag is used with a descriptive alt attribute for
+accessibility.
+
+Are links correctly formatted?: Navigation links are formatted correctly using the <a> tag with
+href attributes.
+
+C. Semantic HTML5 Usage
+Does it use:
+<header>
+<nav>
+<section>
+<article>
+<footer>
+<main>
+Used <header>, <nav>, <article>, and <section>.
+If not, how could it be improved?: the <html> tag should include a lang="en" attribute to assist
+screen readers and search engines. While the structure is good, the addition of a <footer>
+containing author metadata or copyright information would complete the semantic map.
+Furthermore, adding width and height attributes to the <img> tag would prevent layout shifts
+during page loading, ensuring a smoother user experience.
+
+Example 3:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+</head>
+<body>
+  <section id="contact">
+    <h2>Get in Touch</h2>
+    <form action="/submit-form" method="POST">
+      <fieldset>
+        <legend>Newsletter Subscription</legend>
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="user_email" required>
+        <br><br>
+        <input type="submit" value="Subscribe Now">
+    </fieldset>
+  </form>
+</section>
+<section id="links">
+  <h2>Resources</h2>
+<ol>
+    <li><a href="https://google.com">Search Engine</a></li>
+    <li><a href="https://w3schools.com">Learning Web Dev</a></li>
+  </ol>
+  </section>
+</body>
+</html>
+
+Document structure: The document structure of example 3 follows a standard HTML5 skeleton,
+same as example 2 beginning with the <!DOCTYPE html> declaration and containing the
+necessary <html>, <head>, and <body> tags.
+
+Semantic elements used: The semantic elements used here are the <section> tags, which
+divide the page into functional areas, and the <fieldset> and <legend> tags
+Form elements (if any): a <form> container that holds a text-based email input and a submit
+button.
+
+Accessibility features: Accessibility is addressed through the use of the <label> element, which
+is linked to the email input via the for and id attributes.
+
+Code Analysis
+
+A. Structure Analysis
+Does it use <!DOCTYPE html>?: Yes, the declaration is present.
+Are <html>, <head>, and <body> properly structured?: The document is fully structured with all
+required root and meta tags.
+Is indentation clear and readable?: Hierarchy is clear, especially within the <form> and
+<fieldset> elements.
+
+B. Elements and Tags
+What heading tags are used?: Uses multiple <h2> tags to define distinct sections of the page.
+Are lists included?: Includes an ordered list (<ol>) for the resources section
+Are images properly inserted?: No images are used in this example.
+Are links correctly formatted?: Links are correctly formatted to external websites using absolute
+URLs.
+C. Semantic HTML5 Usage
+Does it use:
+<header>
+<nav>
+<section>
+<article>
+<footer>
+<main>
+Used <section> twice to separate the "Contact" area from the "Resources" area.
+If not, how could it be improved?
+Add a <h1> tag at the top of the body to define the page's main purpose, as starting with an
+<h2> breaks the standard heading hierarchy. Adding an autocomplete="email" attribute to the
+input field would also improve the user experience by allowing browsers to fill in the information
+automatically.
